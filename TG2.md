@@ -1,4 +1,4 @@
-# TG2 — Modelo de Negócio
+# TG2 — Modelo de Domínio
 
 ## 1. Descrição do Modelo de Domínio
 
